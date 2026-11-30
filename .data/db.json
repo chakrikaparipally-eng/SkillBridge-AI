@@ -1,0 +1,715 @@
+{
+  "users": [
+    {
+      "id": "user-learner-demo",
+      "name": "Maya Patel",
+      "email": "learner@skillmatcher.demo",
+      "passwordHash": "$2b$10$ZYBHq9cm9L08taD.Bz4vxu59dD16D6vxQjFxSzjyE0WbSah28bmNy",
+      "role": "learner",
+      "headline": "Aspiring Machine Learning & Python Developer",
+      "location": "Austin, TX",
+      "bio": "Computer science sophomore transitioning from Python scripting to applied machine learning and SQL analytics.",
+      "education": "B.S. Computer Science, University of Texas (Expected 2027)",
+      "experienceSummary": "Completed 2 academic data projects and campus Python tutoring.",
+      "skills": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "Git"
+      ],
+      "targetRole": "Junior Machine Learning Engineer",
+      "shareWithRecruiters": true,
+      "learningHours": 28.5,
+      "createdAt": "2026-10-01T10:00:00.000Z",
+      "updatedAt": "2026-11-18T19:49:38.877Z"
+    },
+    {
+      "id": "user-seeker-demo",
+      "name": "Jordan Lee",
+      "email": "seeker@skillmatcher.demo",
+      "passwordHash": "$2b$10$ZYBHq9cm9L08taD.Bz4vxu59dD16D6vxQjFxSzjyE0WbSah28bmNy",
+      "role": "job_seeker",
+      "headline": "Entry-Level AI & Data Engineer",
+      "location": "San Francisco, CA",
+      "bio": "Recent data science graduate focused on building RAG services, scikit-learn models, and FastAPI backends.",
+      "education": "B.S. Data Science, UC Davis (2026)",
+      "experienceSummary": "6-month data engineering internship building ETL jobs in Python and SQL.",
+      "skills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Machine Learning",
+        "scikit-learn",
+        "APIs",
+        "Generative AI",
+        "LLMs"
+      ],
+      "targetRole": "Junior Generative AI Engineer",
+      "shareWithRecruiters": true,
+      "learningHours": 46,
+      "createdAt": "2026-09-18T10:00:00.000Z",
+      "updatedAt": "2026-11-18T19:49:38.877Z"
+    },
+    {
+      "id": "user-recruiter-demo",
+      "name": "Elena Vance",
+      "email": "recruiter@skillmatcher.demo",
+      "passwordHash": "$2b$10$ZYBHq9cm9L08taD.Bz4vxu59dD16D6vxQjFxSzjyE0WbSah28bmNy",
+      "role": "recruiter",
+      "headline": "Technical Talent Lead at Northstar Analytics Labs",
+      "location": "San Francisco, CA",
+      "bio": "Hiring early-career Python, Machine Learning, Data Analytics, and AI Engineering talent.",
+      "education": "M.S. Industrial Psychology",
+      "experienceSummary": "8 years recruiting early-career ML and AI engineers.",
+      "skills": [
+        "Technical Recruiting",
+        "ML Hiring",
+        "Skill Assessment"
+      ],
+      "targetRole": "Hiring Manager",
+      "companyName": "Northstar Analytics Labs",
+      "companyRole": "Lead Technical Recruiter",
+      "shareWithRecruiters": false,
+      "learningHours": 4,
+      "createdAt": "2026-09-10T10:00:00.000Z",
+      "updatedAt": "2026-11-18T19:49:38.877Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "live-job-101",
+      "title": "Applied AI Engineer (New Grad)",
+      "company": "Northstar Analytics Labs",
+      "category": "AI Engineer",
+      "location": "San Francisco, CA (Hybrid)",
+      "jobType": "Full-Time",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$110,000 – $132,000 / yr",
+      "requiredSkills": [
+        "Python",
+        "AI Engineering",
+        "APIs",
+        "LLMs",
+        "SQL"
+      ],
+      "preferredSkills": [
+        "TypeScript",
+        "RAG",
+        "Evaluations",
+        "FastAPI"
+      ],
+      "qualifications": [
+        "Portfolio project integrating structured LLM outputs with a backend API",
+        "Clean SQL and Python fundamentals"
+      ],
+      "description": "Build internal evaluation tools, grounded customer copilots, and automated resume-matching pipelines alongside our applied AI group.",
+      "postedAt": "2026-11-16",
+      "isDemo": false,
+      "recruiterId": "user-recruiter-demo",
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-1",
+      "title": "Junior Machine Learning Engineer",
+      "company": "Northstar Analytics Labs",
+      "category": "Machine Learning Engineer",
+      "location": "San Francisco, CA (Hybrid)",
+      "jobType": "Full-Time",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$105,000 – $128,000 / yr",
+      "requiredSkills": [
+        "Python",
+        "Machine Learning",
+        "scikit-learn",
+        "SQL",
+        "Pandas"
+      ],
+      "preferredSkills": [
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Docker"
+      ],
+      "qualifications": [
+        "B.S. in Computer Science, Data Science, Statistics, or equivalent portfolio",
+        "Demonstrated experience building and validating supervised ML pipelines",
+        "Strong understanding of train/test hygiene and evaluation metrics"
+      ],
+      "description": "Join our applied ML team to train tabular forecasting models, maintain feature pipelines, and deploy scikit-learn and PyTorch inference APIs for B2B enterprise clients.",
+      "postedAt": "2026-11-12",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-2",
+      "title": "AI Engineering Intern — RAG & Agents",
+      "company": "Veridian Cloud Systems",
+      "category": "AI Engineer",
+      "location": "Remote (US / Canada)",
+      "jobType": "Internship",
+      "experienceLevel": "Internship",
+      "salaryRange": "$38 – $46 / hr",
+      "requiredSkills": [
+        "Python",
+        "AI Engineering",
+        "APIs",
+        "Generative AI",
+        "LLMs"
+      ],
+      "preferredSkills": [
+        "TypeScript",
+        "Vector Databases",
+        "Evaluations",
+        "FastAPI"
+      ],
+      "qualifications": [
+        "Currently pursuing a degree or bootcamp in Computer Science or AI",
+        "Hands-on project using Gemini or OpenAI-compatible structured JSON APIs",
+        "Familiarity with embeddings and retrieval-augmented generation"
+      ],
+      "description": "Work alongside senior AI engineers to build automated evaluation suites, refine document chunking pipelines, and ship low-latency streaming assistants.",
+      "postedAt": "2026-11-14",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-3",
+      "title": "Entry-Level Data Analyst",
+      "company": "Harborline Health Tech",
+      "category": "Data Analyst",
+      "location": "Boston, MA (Hybrid)",
+      "jobType": "Full-Time",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$74,000 – $88,000 / yr",
+      "requiredSkills": [
+        "SQL",
+        "Data Analytics",
+        "Excel",
+        "Visualization",
+        "KPIs"
+      ],
+      "preferredSkills": [
+        "Python",
+        "Pandas",
+        "Tableau",
+        "Power BI"
+      ],
+      "qualifications": [
+        "Strong fluency in SQL joins, CTEs, and window functions",
+        "Experience translating business questions into clear dashboards",
+        "Detail-oriented communicator comfortable presenting to product leads"
+      ],
+      "description": "Analyze patient scheduling funnels, maintain warehouse KPI models, and build crisp weekly executive dashboards across clinical operations.",
+      "postedAt": "2026-11-11",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-4",
+      "title": "Associate Data Scientist",
+      "company": "Kestrel Commerce",
+      "category": "Data Scientist",
+      "location": "New York, NY (Remote Eligible)",
+      "jobType": "Remote",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$96,000 – $118,000 / yr",
+      "requiredSkills": [
+        "Python",
+        "Data Science",
+        "Pandas",
+        "SQL",
+        "Statistics",
+        "A/B Testing"
+      ],
+      "preferredSkills": [
+        "Machine Learning",
+        "scikit-learn",
+        "NumPy",
+        "Visualization"
+      ],
+      "qualifications": [
+        "Solid grasp of hypothesis testing, power analysis, and confidence intervals",
+        "Proficiency in Python data stack (Pandas, NumPy, SciPy)",
+        "1+ portfolio projects analyzing conversion or retention funnels"
+      ],
+      "description": "Partner with product managers to design A/B experiments, diagnose checkout drop-offs, and build customer lifetime value models.",
+      "postedAt": "2026-11-10",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-5",
+      "title": "Junior Python Backend Developer",
+      "company": "Cobalt Forge Software",
+      "category": "Python Developer",
+      "location": "Austin, TX (On-site)",
+      "jobType": "Full-Time",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$85,000 – $102,000 / yr",
+      "requiredSkills": [
+        "Python",
+        "FastAPI",
+        "APIs",
+        "SQL",
+        "Git",
+        "Testing"
+      ],
+      "preferredSkills": [
+        "Docker",
+        "OOP",
+        "pytest",
+        "AI Engineering"
+      ],
+      "qualifications": [
+        "Clean, modular Python coding style with type annotations and unit tests",
+        "Understanding of REST API design, status codes, and relational schemas",
+        "Comfort working with Git pull requests and CI checks"
+      ],
+      "description": "Develop reliable FastAPI microservices, background data ingestion workers, and automated pytest regression suites.",
+      "postedAt": "2026-11-09",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-6",
+      "title": "Deep Learning Research Intern",
+      "company": "Aperture Robotics",
+      "category": "Deep Learning Engineer",
+      "location": "Seattle, WA (On-site)",
+      "jobType": "Internship",
+      "experienceLevel": "Internship",
+      "salaryRange": "$42 – $50 / hr",
+      "requiredSkills": [
+        "Python",
+        "Deep Learning",
+        "PyTorch",
+        "Neural Networks"
+      ],
+      "preferredSkills": [
+        "Computer Vision",
+        "CUDA",
+        "Transformers",
+        "CNN"
+      ],
+      "qualifications": [
+        "Experience implementing neural architectures and training loops in PyTorch",
+        "Familiarity with loss debugging, regularization, and GPU profiling",
+        "Strong mathematical foundation in linear algebra and calculus"
+      ],
+      "description": "Assist our perception research group with neural architecture ablations, dataset curation, and mixed-precision training optimization.",
+      "postedAt": "2026-11-15",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-7",
+      "title": "Junior NLP Engineer",
+      "company": "Lexicon Search Co.",
+      "category": "NLP Engineer",
+      "location": "Remote",
+      "jobType": "Remote",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$100,000 – $122,000 / yr",
+      "requiredSkills": [
+        "Python",
+        "NLP",
+        "Transformers",
+        "Embeddings",
+        "Hugging Face"
+      ],
+      "preferredSkills": [
+        "spaCy",
+        "NER",
+        "TF-IDF",
+        "PyTorch"
+      ],
+      "qualifications": [
+        "Practical experience with Hugging Face Transformers and dense embeddings",
+        "Knowledge of NER, text classification, and semantic retrieval evaluation",
+        "Ability to clean noisy PDF and HTML text corpora"
+      ],
+      "description": "Improve document entity extraction and semantic search relevance for legal and technical knowledge bases.",
+      "postedAt": "2026-11-13",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-8",
+      "title": "Computer Vision Intern",
+      "company": "Solstice Industrial Vision",
+      "category": "Computer Vision Engineer",
+      "location": "Chicago, IL (Hybrid)",
+      "jobType": "Internship",
+      "experienceLevel": "Internship",
+      "salaryRange": "$36 – $44 / hr",
+      "requiredSkills": [
+        "Python",
+        "Computer Vision",
+        "OpenCV",
+        "PyTorch"
+      ],
+      "preferredSkills": [
+        "CNN",
+        "Object Detection",
+        "YOLO",
+        "Deep Learning"
+      ],
+      "qualifications": [
+        "Experience with OpenCV image processing and PyTorch transfer learning",
+        "Understanding of bounding-box IoU and classification precision/recall",
+        "Interest in manufacturing quality inspection"
+      ],
+      "description": "Build image augmentation pipelines, benchmark lightweight defect detection models, and streamline camera calibration scripts.",
+      "postedAt": "2026-11-08",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-9",
+      "title": "Junior Generative AI Engineer",
+      "company": "Meridian Workspace AI",
+      "category": "Generative AI Engineer",
+      "location": "Remote",
+      "jobType": "Full-Time",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$112,000 – $135,000 / yr",
+      "requiredSkills": [
+        "Python",
+        "Generative AI",
+        "LLMs",
+        "Prompt Engineering",
+        "RAG",
+        "APIs"
+      ],
+      "preferredSkills": [
+        "Gemini API",
+        "TypeScript",
+        "Evaluations",
+        "AI Engineering"
+      ],
+      "qualifications": [
+        "Shipped at least one LLM application using structured outputs or function calling",
+        "Familiarity with grounding, RAG chunking, and prompt evaluation harnesses",
+        "Strong API engineering habits in Python or TypeScript"
+      ],
+      "description": "Build domain-grounded LLM copilots, design structured extraction schemas, and iterate on automated quality benchmarks.",
+      "postedAt": "2026-11-16",
+      "isDemo": true,
+      "status": "Active"
+    },
+    {
+      "id": "demo-job-10",
+      "title": "Software Developer — Data & AI Tools (Part-Time)",
+      "company": "CivicGrid Open Data",
+      "category": "Software Developer",
+      "location": "Remote",
+      "jobType": "Part-Time",
+      "experienceLevel": "Entry-Level",
+      "salaryRange": "$45 – $55 / hr",
+      "requiredSkills": [
+        "Python",
+        "TypeScript",
+        "SQL",
+        "Git",
+        "APIs"
+      ],
+      "preferredSkills": [
+        "Data Analytics",
+        "AI Engineering",
+        "Testing"
+      ],
+      "qualifications": [
+        "Comfortable building full-stack web features and REST APIs",
+        "Familiarity with relational queries and clean code reviews",
+        "Ideal for students or early-career engineers seeking flexible hours"
+      ],
+      "description": "Maintain public workforce analytics dashboards, data import APIs, and automated quality checks in an open-data engineering team.",
+      "postedAt": "2026-11-07",
+      "isDemo": true,
+      "status": "Active"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-seed-1",
+      "jobId": "live-job-101",
+      "userId": "user-seeker-demo",
+      "candidateName": "Jordan Lee",
+      "candidateEmail": "seeker@skillmatcher.demo",
+      "coverNote": "Built a grounded RAG documentation assistant with Python APIs and structured JSON outputs during my capstone.",
+      "matchScore": 70,
+      "matchingSkills": [
+        "Python",
+        "APIs",
+        "LLMs",
+        "SQL"
+      ],
+      "missingSkills": [
+        "AI Engineering"
+      ],
+      "status": "Shortlisted",
+      "shortlisted": true,
+      "appliedAt": "2026-11-16T10:15:00.000Z",
+      "updatedAt": "2026-11-16T15:00:00.000Z"
+    },
+    {
+      "id": "app-seed-2",
+      "jobId": "demo-job-1",
+      "userId": "user-learner-demo",
+      "candidateName": "Maya Patel",
+      "candidateEmail": "learner@skillmatcher.demo",
+      "coverNote": "Completed Python and ML fundamentals and eager to grow into production ML pipelines.",
+      "matchScore": 64,
+      "matchingSkills": [
+        "Python",
+        "Machine Learning",
+        "SQL",
+        "Pandas"
+      ],
+      "missingSkills": [
+        "scikit-learn"
+      ],
+      "status": "Under Review",
+      "shortlisted": false,
+      "appliedAt": "2026-11-15T12:00:00.000Z",
+      "updatedAt": "2026-11-15T12:00:00.000Z"
+    }
+  ],
+  "savedJobs": {
+    "user-learner-demo": [
+      "demo-job-1",
+      "demo-job-3"
+    ],
+    "user-seeker-demo": [
+      "live-job-101",
+      "demo-job-9"
+    ]
+  },
+  "quizResults": [
+    {
+      "id": "quiz-seed-1",
+      "userId": "user-learner-demo",
+      "skillSlug": "python-programming",
+      "skillTitle": "Python Programming",
+      "difficulty": "Beginner",
+      "score": 4,
+      "totalQuestions": 5,
+      "percentage": 80,
+      "performanceLevel": "Proficient",
+      "weakTopics": [
+        "Async I/O"
+      ],
+      "recommendedTopics": [
+        "Dataclasses & Exception Handling",
+        "Unit Testing with pytest"
+      ],
+      "timeSpentSeconds": 245,
+      "completedAt": "2026-11-13T16:20:00.000Z"
+    },
+    {
+      "id": "quiz-seed-2",
+      "userId": "user-learner-demo",
+      "skillSlug": "machine-learning",
+      "skillTitle": "Machine Learning",
+      "difficulty": "Beginner",
+      "score": 3,
+      "totalQuestions": 5,
+      "percentage": 60,
+      "performanceLevel": "Developing",
+      "weakTopics": [
+        "Cross-Validation",
+        "Overfitting Prevention"
+      ],
+      "recommendedTopics": [
+        "Data Splitting Discipline",
+        "F1 & Precision-Recall"
+      ],
+      "timeSpentSeconds": 310,
+      "completedAt": "2026-11-15T14:10:00.000Z"
+    },
+    {
+      "id": "quiz-seed-3",
+      "userId": "user-seeker-demo",
+      "skillSlug": "generative-ai-llms",
+      "skillTitle": "Generative AI and Large Language Models (LLMs)",
+      "difficulty": "Intermediate",
+      "score": 5,
+      "totalQuestions": 5,
+      "percentage": 100,
+      "performanceLevel": "Advanced Mastery",
+      "weakTopics": [],
+      "recommendedTopics": [
+        "LoRA Fine-Tuning",
+        "Safety Evaluations"
+      ],
+      "timeSpentSeconds": 215,
+      "completedAt": "2026-11-15T18:45:00.000Z"
+    }
+  ],
+  "progress": {
+    "user-learner-demo": {
+      "userId": "user-learner-demo",
+      "completedLessonIds": [
+        "py-b1",
+        "py-i1",
+        "ml-b1",
+        "da-b1"
+      ],
+      "exploredSkillSlugs": [
+        "python-programming",
+        "machine-learning",
+        "data-analytics",
+        "data-science"
+      ],
+      "updatedAt": "2026-11-18T19:49:38.877Z"
+    },
+    "user-seeker-demo": {
+      "userId": "user-seeker-demo",
+      "completedLessonIds": [
+        "py-b1",
+        "py-i1",
+        "py-a1",
+        "ml-b1",
+        "ml-i1",
+        "aie-b1",
+        "llm-b1"
+      ],
+      "exploredSkillSlugs": [
+        "python-programming",
+        "machine-learning",
+        "ai-engineering",
+        "generative-ai-llms"
+      ],
+      "updatedAt": "2026-11-18T19:49:38.877Z"
+    }
+  },
+  "resumes": [
+    {
+      "id": "resume-seed-1",
+      "userId": "user-learner-demo",
+      "fileName": "Maya_Patel_Resume_Sample.pdf",
+      "fileType": "pdf",
+      "uploadedAt": "2026-11-14T11:30:00.000Z",
+      "candidateName": "Maya Patel",
+      "email": "learner@skillmatcher.demo",
+      "education": [
+        "B.S. Computer Science, University of Texas (Expected 2027)"
+      ],
+      "technicalSkills": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "SQL",
+        "Machine Learning",
+        "Git"
+      ],
+      "programmingLanguages": [
+        "Python",
+        "SQL"
+      ],
+      "projects": [
+        "Customer Churn Notebook using scikit-learn",
+        "Campus Tutoring Scheduler CLI"
+      ],
+      "certifications": [
+        "CS50P Python Certificate"
+      ],
+      "experience": [
+        "Peer Python Lab Tutor (2025–2026)"
+      ],
+      "achievements": [
+        "Dean’s List 2025",
+        "Top 10% Campus Hackathon"
+      ],
+      "strengths": [
+        "Strong foundational Python and Pandas data manipulation skills",
+        "Clean academic project showing supervised ML evaluation"
+      ],
+      "missingSkills": [
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "Docker"
+      ],
+      "improvementSuggestions": [
+        "Add quantified accuracy or latency metrics to your Customer Churn project bullet.",
+        "Complete a Deep Learning mini project using PyTorch or TensorFlow to qualify for ML Engineer roles."
+      ],
+      "atsRecommendations": [
+        "Include standard section headings: Education, Technical Skills, Projects, Experience.",
+        "Mirror exact keywords such as scikit-learn and REST APIs where applicable."
+      ],
+      "suitableJobRoles": [
+        "Junior Machine Learning Engineer",
+        "Entry-Level Data Analyst",
+        "Junior Python Backend Developer"
+      ],
+      "summary": "Strong early-career Python and analytics foundation ready to expand into Deep Learning and API deployment."
+    },
+    {
+      "id": "resume-seed-2",
+      "userId": "user-seeker-demo",
+      "fileName": "Jordan_Lee_Resume_Sample.pdf",
+      "fileType": "pdf",
+      "uploadedAt": "2026-11-15T09:15:00.000Z",
+      "candidateName": "Jordan Lee",
+      "email": "seeker@skillmatcher.demo",
+      "education": [
+        "B.S. Data Science, UC Davis (2026)"
+      ],
+      "technicalSkills": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "Machine Learning",
+        "scikit-learn",
+        "APIs",
+        "Generative AI",
+        "LLMs"
+      ],
+      "programmingLanguages": [
+        "Python",
+        "SQL",
+        "TypeScript"
+      ],
+      "projects": [
+        "Grounded RAG Docs Search Engine",
+        "Retail Demand Forecaster in scikit-learn"
+      ],
+      "certifications": [
+        "Hugging Face NLP Course Completion"
+      ],
+      "experience": [
+        "Data Engineering Intern — Pacific Retail Insights (6 months)"
+      ],
+      "achievements": [
+        "Reduced ETL runtime by 34% using vectorized Pandas pipelines"
+      ],
+      "strengths": [
+        "Practical internship experience with Python ETL and SQL",
+        "Demonstrated LLM and API integration skills"
+      ],
+      "missingSkills": [
+        "RAG",
+        "Prompt Engineering",
+        "Vector Databases",
+        "Evaluations"
+      ],
+      "improvementSuggestions": [
+        "Explicitly list RAG and Prompt Engineering evaluation metrics on your Docs Search Engine project."
+      ],
+      "atsRecommendations": [
+        "Place technical stack tags clearly beneath each project title for fast recruiter scanning."
+      ],
+      "suitableJobRoles": [
+        "Applied AI Engineer (New Grad)",
+        "Junior Generative AI Engineer",
+        "Associate Data Scientist"
+      ],
+      "summary": "Job-ready data & AI graduate with internship experience and strong Python/LLM API fundamentals."
+    }
+  ],
+  "passwordResets": []
+}

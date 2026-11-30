@@ -1,0 +1,6 @@
+{
+  "name": "Skill to Job Matcher",
+  "description": "AI-powered technical skill development, assessment, resume analysis, and career matching platform for learners, job seekers, and recruiters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -36,7 +36,7 @@ export async function POST(request: Request) {
       model: GEMINI_MODEL,
       history: formattedHistory,
       config: {
-        systemInstruction: `You are an encouraging, senior technical mentor inside Skill Bridge.
+        systemInstruction: `You are an encouraging, senior technical mentor inside SkillBridge-AI.
 ${contextDesc}
 Your responsibilities:
 1. Explain complex AI, ML, Python, and data concepts in plain, beginner-friendly language first, then show clean runnable code examples when helpful.

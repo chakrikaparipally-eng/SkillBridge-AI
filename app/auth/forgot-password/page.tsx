@@ -67,7 +67,7 @@ export default function ForgotPasswordPage() {
       <div className="mx-auto w-full max-w-md">
         <div className="text-center">
           <Link href="/" className="text-xl font-bold tracking-tight text-white">
-            Skill Bridge
+            SkillBridge-AI
           </Link>
           <h1 className="mt-4 text-2xl font-bold text-white">Reset your password</h1>
           <p className="mt-1.5 text-sm text-slate-400">

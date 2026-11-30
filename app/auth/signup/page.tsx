@@ -48,7 +48,7 @@ export default function SignupPage() {
       <div className="mx-auto w-full max-w-lg">
         <div className="text-center">
           <Link href="/" className="text-xl font-bold tracking-tight text-white">
-            Skill Bridge
+            SkillBridge-AI
           </Link>
           <h1 className="mt-4 text-2xl font-bold text-white">Create your account</h1>
           <p className="mt-1.5 text-sm text-slate-400">

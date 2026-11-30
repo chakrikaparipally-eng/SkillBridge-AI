@@ -47,7 +47,7 @@ function SidebarContent({
     <div className="flex h-full flex-col bg-[#0B1120] text-slate-200">
       <div className="flex h-16 items-center justify-between border-b border-slate-800/80 px-5">
         <Link href="/" className="text-base font-bold tracking-tight text-white whitespace-nowrap shrink-0">
-          Skill Bridge
+          SkillBridge-AI
         </Link>
         <button
           type="button"

@@ -66,7 +66,7 @@ export default function LoginPage() {
       <div className="mx-auto w-full max-w-md">
         <div className="text-center">
           <Link href="/" className="text-xl font-bold tracking-tight text-white">
-            Skill Bridge
+            SkillBridge-AI
           </Link>
           <h1 className="mt-4 text-2xl font-bold text-white">Sign in to your workspace</h1>
           <p className="mt-1.5 text-sm text-slate-400">
@@ -162,7 +162,7 @@ export default function LoginPage() {
           </div>
 
           <p className="mt-6 text-center text-xs text-slate-600">
-            New to Skill Bridge?{' '}
+            New to SkillBridge-AI?{' '}
             <Link href="/auth/signup" className="font-semibold text-[#2563EB] hover:underline">
               Create an account
             </Link>

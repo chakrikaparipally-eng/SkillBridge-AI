@@ -25,25 +25,25 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  applicationName: 'Skill Bridge',
+  applicationName: 'SkillBridge-AI',
   metadataBase: new URL(
     process.env.APP_URL && process.env.APP_URL.startsWith('http')
       ? process.env.APP_URL
       : 'http://localhost:3000'
   ),
-  title: 'Skill Bridge',
+  title: 'SkillBridge-AI',
   description:
     'Develop in-demand technical skills across 10 structured AI & data tracks, validate mastery with Gemini quizzes, analyze your resume, and match transparently with technical roles.',
   openGraph: {
-    siteName: 'Skill Bridge',
-    title: 'Skill Bridge — Turn Your Skills Into Your Career',
+    siteName: 'SkillBridge-AI',
+    title: 'SkillBridge-AI — Turn Your Skills Into Your Career',
     description:
       'Structured AI & engineering learning paths, interactive assessments, resume analysis, skill gap diagnostics, and transparent job matching.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Skill Bridge',
+    title: 'SkillBridge-AI',
     description:
       'AI-powered skill development, assessment, resume analysis, and career matching platform.',
   },

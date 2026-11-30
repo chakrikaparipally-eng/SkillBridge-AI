@@ -23,7 +23,7 @@ export default function LandingPage() {
             href="/"
             className="text-lg font-bold tracking-tight text-[#0F172A] whitespace-nowrap shrink-0"
           >
-            Skill Bridge
+            SkillBridge-AI
           </Link>
 
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
@@ -182,7 +182,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-              How Skill Bridge Works
+              How SkillBridge-AI Works
             </h2>
             <p className="mt-2 text-sm text-slate-600">
               A connected workflow moving beginners from structured learning to verified job readiness.
@@ -365,7 +365,7 @@ export default function LandingPage() {
         <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
           <div className="rounded-xl border border-slate-200 bg-white p-6">
             <p className="text-sm leading-relaxed text-slate-700">
-              “Before using Skill Bridge, I knew basic Python syntax but had no idea which ML topics
+              “Before using SkillBridge-AI, I knew basic Python syntax but had no idea which ML topics
               employers tested. Completing the Machine Learning roadmap, taking three timed quizzes, and closing my
               scikit-learn gap lifted my role match from 45% to 88% in five weeks.”
             </p>
@@ -410,7 +410,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
             <div className="md:col-span-2">
-              <p className="text-base font-bold text-white">Skill Bridge</p>
+              <p className="text-base font-bold text-white">SkillBridge-AI</p>
               <p className="mt-2 max-w-md text-sm text-slate-400">
                 An AI-powered skill development, assessment, resume intelligence, and career matching platform for
                 learners, job seekers, and recruiters.
@@ -458,7 +458,7 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="mt-10 border-t border-slate-800 pt-6 text-xs text-slate-500">
-            © 2026 Skill Bridge. Sample job listings are clearly labeled for demonstration alongside live recruiter posts.
+            © 2026 SkillBridge-AI. Sample job listings are clearly labeled for demonstration alongside live recruiter posts.
           </div>
         </div>
       </footer>
@@ -470,7 +470,7 @@ export default function LandingPage() {
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <h3 className="text-lg font-semibold">
                 {modalView === 'about'
-                  ? 'About Skill Bridge'
+                  ? 'About SkillBridge-AI'
                   : modalView === 'contact'
                     ? 'Contact Our Team'
                     : 'Privacy Policy & Candidate Consent'}
@@ -491,7 +491,7 @@ export default function LandingPage() {
             {modalView === 'about' && (
               <div className="mt-4 space-y-3 text-sm leading-relaxed text-slate-600">
                 <p>
-                  Skill Bridge helps beginners bridge the gap between foundational coding tutorials and real
+                  SkillBridge-AI helps beginners bridge the gap between foundational coding tutorials and real
                   technical job requirements.
                 </p>
                 <p>

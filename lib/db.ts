@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import bcrypt from 'bcryptjs';
 import { DEMO_JOBS } from './jobs-data';
@@ -23,8 +24,11 @@ export interface DatabaseSchema {
   passwordResets: { email: string; code: string; expiresAt: number }[];
 }
 
-const DATA_DIR = path.join(process.cwd(), '.data');
-const DB_PATH = path.join(DATA_DIR, 'db.json');
+const LOCAL_DATA_DIR = path.join(process.cwd(), '.data');
+const TMP_DATA_DIR = path.join(os.tmpdir(), 'skill-bridge-data');
+
+let memoryDb: DatabaseSchema | null = null;
+let resolvedDbPath: string | null = null;
 
 function buildSeedDatabase(): DatabaseSchema {
   const demoPassHash = bcrypt.hashSync('DemoPass123!', 10);
@@ -286,27 +290,65 @@ function buildSeedDatabase(): DatabaseSchema {
   };
 }
 
-function ensureDbFile(): void {
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
+function getWritableDbPath(): string | null {
+  if (resolvedDbPath) return resolvedDbPath;
+
+  const candidates = process.env.VERCEL
+    ? [TMP_DATA_DIR]
+    : [LOCAL_DATA_DIR, TMP_DATA_DIR];
+
+  for (const dir of candidates) {
+    try {
+      if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, { recursive: true });
+      }
+      const dbFile = path.join(dir, 'db.json');
+      if (!fs.existsSync(dbFile)) {
+        const seed = memoryDb ?? buildSeedDatabase();
+        memoryDb = seed;
+        fs.writeFileSync(dbFile, JSON.stringify(seed, null, 2), 'utf-8');
+      } else {
+        fs.accessSync(dir, fs.constants.W_OK);
+      }
+      resolvedDbPath = dbFile;
+      return resolvedDbPath;
+    } catch {
+      continue;
+    }
   }
-  if (!fs.existsSync(DB_PATH)) {
-    const seed = buildSeedDatabase();
-    fs.writeFileSync(DB_PATH, JSON.stringify(seed, null, 2), 'utf-8');
-  }
+  return null;
 }
 
 export function readDb(): DatabaseSchema {
-  ensureDbFile();
-  const raw = fs.readFileSync(DB_PATH, 'utf-8');
-  return JSON.parse(raw) as DatabaseSchema;
+  const dbPath = getWritableDbPath();
+  if (dbPath) {
+    try {
+      const raw = fs.readFileSync(dbPath, 'utf-8');
+      const parsed = JSON.parse(raw) as DatabaseSchema;
+      memoryDb = parsed;
+      return parsed;
+    } catch {
+      // Fall back to in-memory seed if file read fails
+    }
+  }
+  if (!memoryDb) {
+    memoryDb = buildSeedDatabase();
+  }
+  return memoryDb;
 }
 
 export function writeDb(data: DatabaseSchema): void {
-  ensureDbFile();
-  const tempPath = `${DB_PATH}.tmp`;
-  fs.writeFileSync(tempPath, JSON.stringify(data, null, 2), 'utf-8');
-  fs.renameSync(tempPath, DB_PATH);
+  memoryDb = data;
+  const dbPath = getWritableDbPath();
+  if (!dbPath) return;
+
+  try {
+    const tempPath = `${dbPath}.tmp`;
+    fs.writeFileSync(tempPath, JSON.stringify(data, null, 2), 'utf-8');
+    fs.renameSync(tempPath, dbPath);
+  } catch {
+    // Keep updated in-memory copy when filesystem is read-only
+  }
 }
 
 export function toPublicUser(user: UserProfile): PublicUser {
